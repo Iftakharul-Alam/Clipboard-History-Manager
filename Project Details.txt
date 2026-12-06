@@ -1,0 +1,34 @@
+Clipboard History Manager
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+Storage: In-memory history with optional JSON/CSV export
+External Libraries: None required
+
+Software features
+- Clipboard monitoring: Detect new text copied while monitoring is enabled.
+- Clipboard history: Display recently copied text with timestamps.
+- Instant search: Find saved clipboard entries by keyword.
+- One-click reuse: Copy an earlier entry back to the clipboard.
+- Pin favorites: Keep important snippets at the top.
+- Duplicate detection: Avoid adding identical consecutive entries.
+- Text statistics: Display character and word counts.
+- Edit snippets: Modify saved clipboard entries.
+- Delete and clear: Remove individual entries or the entire history.
+- Export and import: Save or load clipboard history as JSON, and export CSV.
+- Privacy controls: Pause monitoring, limit history size, and exclude likely sensitive content.
+- Offline operation: No cloud account or internet connection required.
+
+
+How to install and run
+1. Download and extract the ZIP file.
+2. Open the project folder in VS Code or a terminal.
+3. Run:
+Bash
+python clipboard_history_manager.py
+
+4. Click Start Monitoring.
+5. Copy some text from a browser, document, or application.
+6. View the captured text in the history table.
+7. Select an entry and click Copy Again to reuse it.
+8. Use Export JSON or Export CSV to save your history.
